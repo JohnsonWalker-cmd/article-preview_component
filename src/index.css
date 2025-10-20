@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-sans : "Manrope", sans-serif;
+    --color-dark-grayish-blue: hsl(217, 19%, 35%);
+    --color-desaturated-dark-blue: hsl(214, 17%, 51%);
+    --color-grayish-blue: hsl(212, 23%, 69%);
+    --color-light-grayish-blue: hsl(210, 46%, 95%);
+}
+body{
+    background-color: hsl(212, 23%, 69%);
+    margin: 60px 60px;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
